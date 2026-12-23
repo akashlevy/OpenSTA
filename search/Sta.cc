@@ -1282,6 +1282,7 @@ Sta::removeClock(Clock *clk,
   sdc->removeClock(clk);
   search_->arrivalsInvalid();
   power_->activitiesInvalid();
+  sdc->mode()->clkNetwork()->clkPinsInvalid();
 }
 
 bool
