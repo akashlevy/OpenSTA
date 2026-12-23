@@ -143,6 +143,7 @@ record_example_tests {
 record_public_tests {
   bidirect_pad_fanout
   clock_delete_inst
+  cmd_file_line
   dcalc_cond_disabled_slew
   dcalc_incr_annotated_load_slew
   dcalc_incr_out_to_out_arc
